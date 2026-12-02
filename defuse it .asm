@@ -642,7 +642,7 @@ DGS_DW:
     pop bx
     pop ax
     ret
-DRAW_GAME_SCREEN ENDP
+DRAW_GAME_SCREEN
 
 DRAW_BOMB PROC
     push ax
